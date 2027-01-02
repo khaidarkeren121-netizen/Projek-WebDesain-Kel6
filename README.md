@@ -9,12 +9,7 @@ Explore Lampung adalah aplikasi web informasi wisata dan kuliner daerah Lampung 
 - Membantu pengunjung menelusuri lokasi wisata melalui tautan Google Maps dan informasi pendukung.
 - Menyediakan antarmuka responsif, konsisten, dan ramah pengguna di layar laptop maupun ponsel.
 
-## Fitur Utama
-1. **Beranda (`index.html`)** — pengantar portal, highlight editorial, dan cuplikan destinasi serta kuliner.
-2. **Destinasi (`destinasi.html`)** — daftar/galeri tempat wisata dengan fitur filter kategori dan pencarian.
-3. **Detail Wisata (`detail.html`)** — rincian destinasi dan tautan lokasi Google Maps.
-4. **Kuliner (`kuliner.html`)** — katalog/informasi singkat kuliner khas Lampung.
-5. **Tentang (`tentang.html`)** — profil portal, konsep desain, dan informasi pengembang.
+
 
 ## Teknologi & Pendekatan
 - **HTML5** — struktur halaman semantik dan terhubung antar-navigasi.
