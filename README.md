@@ -1,5 +1,5 @@
 # Explore Lampung
-### Portal Wisata & Kuliner Daerah Lampung
+### Portal Wisata & Kuliner Daerah Lampung 
 
 Explore Lampung adalah aplikasi web informasi wisata dan kuliner daerah Lampung dengan konsep editorial ala majalah digital. Proyek ini disusun sebagai tugas projek akhir mata kuliah **Desain Web** di **UMPRI** untuk studi kasus **#3 — Portal Wisata & Kuliner Daerah**.
 
@@ -52,13 +52,13 @@ Explore-Lampung/
 - Panduan kontribusi tersedia di `CONTRIBUTING.md`, riwayat perubahan di `CHANGELOG.md`, dan lisensi di `LICENSE`.
 
 ## Pengembang
-- **Institusi:** UMPRI
+- **Institusi:** UNIVERSITAS MUHAMMADIYAH PRINGSEWU
 - **Mata Kuliah:** Desain Web
+- **Dosen Pengampu:** Sonianto
 - **Jenis Tugas:** Projek Akhir (Kelompok, 4–5 orang)
 - **Studi Kasus:** #3 — Portal Wisata & Kuliner Daerah
 - **Kelas:** Kelas B
 - **Kelompok:** Kelompok 6
-- **Dosen Pengampu:** Sonianto
 - **Anggota Kelompok:**
   1. Lutfia Wardhani — NIM: 2025606601051
   2. Anisa Herviana — NIM: 2025606601042
